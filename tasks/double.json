@@ -1,0 +1,1 @@
+{"name":"double","description":"Double an integer","examples":[{"input":1,"output":2},{"input":3,"output":6},{"input":-2,"output":-4}]}

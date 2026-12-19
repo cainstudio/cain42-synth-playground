@@ -1,0 +1,1 @@
+{"name":"reverse_string","description":"Reverse a string","examples":[{"input":"abc","output":"cba"},{"input":"","output":""},{"input":"CAIN","output":"NIAC"}]}
