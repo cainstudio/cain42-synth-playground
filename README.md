@@ -25,3 +25,7 @@ synthplay run --task tasks/double.json --solver double
 
 ## License
 Apache-2.0 © 2026 FIRME AI CORPORATION.
+
+## CAIN-42 development benchmarks
+
+The [D016–D021 benchmark specification](D016-D021-BENCHMARKS.md) describes comparison units, pairing and resource accounting. See the [canonical reports and evidence](https://github.com/cainstudio/cain-42-public-evidence/tree/main/research/d016-d021). This sandbox does not include the sealed study generators or an independent holdout.
